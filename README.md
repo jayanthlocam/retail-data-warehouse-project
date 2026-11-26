@@ -117,12 +117,17 @@ The implementation stack will be documented here once the database platform, SQL
   - [x] Initial business problem and project scope drafted
   - [x] Source files identified
   - [x] High-level architecture diagram prepared
+  - [x] Data flow and integration diagrams prepared
+  - [x] Project naming conventions documented
   - [ ] Detailed requirements documentation
   - [x] Database and layer setup
   - [x] Bronze layer implementation
   - [x] Silver layer implementation
   - [x] Gold layer modelling
-  - [x] Data quality testing
+  - [x] Historical product matching and unmatched sales status
+  - [x] Calendar dimension created for 2010–2014
+  - [x] Bronze, Silver, and Gold validation scripts
+  - [x] Sales counts, amounts, and quantities reconciled between Silver and Gold
   - [ ] SQL analysis and Power BI reporting
 </details>
 
