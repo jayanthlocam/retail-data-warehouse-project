@@ -29,7 +29,17 @@ SELECT
     sd.sls_due_dt AS due_date,
     sd.sls_sales AS sales_amount,
     sd.sls_quantity AS quantity,
-    sd.sls_price AS price
+    sd.sls_price AS price,
+
+    -- Keep the source product number even when no historical version matches.
+    sd.sls_prd_key AS product_number,
+
+    -- Explain missing product keys instead of hiding these sales in reports.
+    CASE
+        WHEN sd.sls_order_dt IS NULL THEN 'Missing order date'
+        WHEN dp.product_key IS NULL THEN 'No matching historical version'
+        ELSE 'Matched'
+    END AS product_match_status
 
 FROM silver.crm_sales_details AS sd
 
