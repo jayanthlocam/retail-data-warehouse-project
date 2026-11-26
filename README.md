@@ -118,11 +118,11 @@ The implementation stack will be documented here once the database platform, SQL
   - [x] Source files identified
   - [x] High-level architecture diagram prepared
   - [ ] Detailed requirements documentation
-  - [ ] Database and layer setup
-  - [ ] Bronze layer implementation
-  - [ ] Silver layer implementation
-  - [ ] Gold layer modelling
-  - [ ] Data quality testing
+  - [x] Database and layer setup
+  - [x] Bronze layer implementation
+  - [x] Silver layer implementation
+  - [x] Gold layer modelling
+  - [x] Data quality testing
   - [ ] SQL analysis and Power BI reporting
 </details>
 
